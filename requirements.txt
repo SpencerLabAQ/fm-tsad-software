@@ -1,0 +1,7 @@
+notebook
+salesforce-merlion
+chronos-forecasting
+EasyTSAD # fix issues
+torchinfo
+adtk
+granite-tsfm
